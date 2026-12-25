@@ -1,0 +1,1012 @@
+{
+  "day_halo": {
+    "observational": [
+      {
+        "cohort": "Night buyer (post-launch)",
+        "users": 8968,
+        "avg_pre_day_orders": 3.4539473684210527,
+        "avg_post_day_orders": 3.4391168599464765,
+        "avg_change_day_orders": -0.014830508474576272,
+        "pct_change_vs_pre": -0.429378531073442,
+        "avg_pre_day_gmv": 1991.0788927296992,
+        "avg_post_day_gmv": 1976.5446788581648
+      },
+      {
+        "cohort": "Day-only / non-night user",
+        "users": 33032,
+        "avg_pre_day_orders": 3.399128118188423,
+        "avg_post_day_orders": 3.437303221118915,
+        "avg_change_day_orders": 0.038175102930491644,
+        "pct_change_vs_pre": 1.1230851442821617,
+        "avg_pre_day_gmv": 1960.8684079075013,
+        "avg_post_day_gmv": 1978.0212672560058
+      }
+    ],
+    "observational_did_p_value": 0.08889780166648435,
+    "itt": [
+      {
+        "experiment_group": "free_delivery",
+        "users": 21098,
+        "avg_pre_day_orders": 3.40757417764717,
+        "avg_post_day_orders": 3.4539292823964356,
+        "avg_diff_day_orders": 0.04635510474926533,
+        "avg_post_day_gmv": 1991.3396985496313,
+        "avg_post_day_cm": 328.6572089107972
+      },
+      {
+        "experiment_group": "control",
+        "users": 20902,
+        "avg_pre_day_orders": 3.4141230504257964,
+        "avg_post_day_orders": 3.421299397186872,
+        "avg_diff_day_orders": 0.007176346761075495,
+        "avg_post_day_gmv": 1963.944417759074,
+        "avg_post_day_cm": 323.6758090421955
+      }
+    ],
+    "itt_did_p_value": 0.12516505201197392,
+    "selection_bias_note": "Observational comparison suffers from selection bias: users who choose to order at night tend to be heavier Zippto users overall (higher baseline pre-launch day orders too). The randomized ITT comparison (free_delivery vs control) removes selection bias."
+  },
+  "forecast": {
+    "model_slope_orders_per_day": -1.0385167464114862,
+    "model_intercept": 552.5413533834586,
+    "dow_factors": {
+      "0": 1.0097,
+      "1": 0.9802,
+      "2": 1.008,
+      "3": 1.0256,
+      "4": 0.9718,
+      "5": 1.0067,
+      "6": 0.9981
+    },
+    "backtest_residual_std": 20.310239274729277,
+    "backtest_metrics": {
+      "trend_plus_dow": {
+        "mae": 22.642702099170002,
+        "rmse": 25.807252839338386,
+        "mape_pct": 4.4319169691008025
+      },
+      "seasonal_naive_lag7": {
+        "mae": 19.357142857142858,
+        "rmse": 27.33260742357795,
+        "mape_pct": 3.9121208305246236
+      },
+      "flat_last7_mean": {
+        "mae": 17.540816326530603,
+        "rmse": 24.70912415134398,
+        "mape_pct": 3.574980392678339
+      }
+    },
+    "backtest_daily": [
+      {
+        "date": "2026-11-09",
+        "actual": 509.0,
+        "trend_plus_dow": 487.6,
+        "seasonal_naive_lag7": 521.0,
+        "flat_last7_mean": 519.6
+      },
+      {
+        "date": "2026-11-10",
+        "actual": 522.0,
+        "trend_plus_dow": 499.9,
+        "seasonal_naive_lag7": 525.0,
+        "flat_last7_mean": 519.6
+      },
+      {
+        "date": "2026-11-11",
+        "actual": 504.0,
+        "trend_plus_dow": 507.2,
+        "seasonal_naive_lag7": 502.0,
+        "flat_last7_mean": 519.6
+      },
+      {
+        "date": "2026-11-12",
+        "actual": 510.0,
+        "trend_plus_dow": 486.4,
+        "seasonal_naive_lag7": 522.0,
+        "flat_last7_mean": 519.6
+      },
+      {
+        "date": "2026-11-13",
+        "actual": 505.0,
+        "trend_plus_dow": 497.7,
+        "seasonal_naive_lag7": 524.0,
+        "flat_last7_mean": 519.6
+      },
+      {
+        "date": "2026-11-14",
+        "actual": 524.0,
+        "trend_plus_dow": 489.2,
+        "seasonal_naive_lag7": 529.0,
+        "flat_last7_mean": 519.6
+      },
+      {
+        "date": "2026-11-15",
+        "actual": 493.0,
+        "trend_plus_dow": 500.6,
+        "seasonal_naive_lag7": 514.0,
+        "flat_last7_mean": 519.6
+      },
+      {
+        "date": "2026-11-16",
+        "actual": 499.0,
+        "trend_plus_dow": 478.2,
+        "seasonal_naive_lag7": 521.0,
+        "flat_last7_mean": 519.6
+      },
+      {
+        "date": "2026-11-17",
+        "actual": 516.0,
+        "trend_plus_dow": 490.2,
+        "seasonal_naive_lag7": 525.0,
+        "flat_last7_mean": 519.6
+      },
+      {
+        "date": "2026-11-18",
+        "actual": 551.0,
+        "trend_plus_dow": 497.3,
+        "seasonal_naive_lag7": 502.0,
+        "flat_last7_mean": 519.6
+      },
+      {
+        "date": "2026-11-19",
+        "actual": 447.0,
+        "trend_plus_dow": 476.9,
+        "seasonal_naive_lag7": 522.0,
+        "flat_last7_mean": 519.6
+      },
+      {
+        "date": "2026-11-20",
+        "actual": 516.0,
+        "trend_plus_dow": 487.9,
+        "seasonal_naive_lag7": 524.0,
+        "flat_last7_mean": 519.6
+      },
+      {
+        "date": "2026-11-21",
+        "actual": 505.0,
+        "trend_plus_dow": 479.6,
+        "seasonal_naive_lag7": 529.0,
+        "flat_last7_mean": 519.6
+      },
+      {
+        "date": "2026-11-22",
+        "actual": 504.0,
+        "trend_plus_dow": 490.8,
+        "seasonal_naive_lag7": 514.0,
+        "flat_last7_mean": 519.6
+      }
+    ],
+    "history_daily": [
+      {
+        "order_date_ist": "2026-09-28",
+        "week_num": 9,
+        "dow_num": 1,
+        "dow_name": "Monday",
+        "night_orders": 581,
+        "night_gmv": 276812.77000000014,
+        "night_cm": -9658.746200000001
+      },
+      {
+        "order_date_ist": "2026-09-29",
+        "week_num": 9,
+        "dow_num": 2,
+        "dow_name": "Tuesday",
+        "night_orders": 536,
+        "night_gmv": 245394.71999999988,
+        "night_cm": -15213.534399999999
+      },
+      {
+        "order_date_ist": "2026-09-30",
+        "week_num": 9,
+        "dow_num": 3,
+        "dow_name": "Wednesday",
+        "night_orders": 635,
+        "night_gmv": 297158.58999999997,
+        "night_cm": -9350.495400000009
+      },
+      {
+        "order_date_ist": "2026-10-01",
+        "week_num": 9,
+        "dow_num": 4,
+        "dow_name": "Thursday",
+        "night_orders": 559,
+        "night_gmv": 256985.06999999998,
+        "night_cm": -12654.328400000002
+      },
+      {
+        "order_date_ist": "2026-10-02",
+        "week_num": 9,
+        "dow_num": 5,
+        "dow_name": "Friday",
+        "night_orders": 526,
+        "night_gmv": 237657.80999999994,
+        "night_cm": -15632.306799999998
+      },
+      {
+        "order_date_ist": "2026-10-03",
+        "week_num": 9,
+        "dow_num": 6,
+        "dow_name": "Saturday",
+        "night_orders": 523,
+        "night_gmv": 246770.29999999996,
+        "night_cm": -13768.550199999998
+      },
+      {
+        "order_date_ist": "2026-10-04",
+        "week_num": 9,
+        "dow_num": 0,
+        "dow_name": "Sunday",
+        "night_orders": 586,
+        "night_gmv": 289670.60000000003,
+        "night_cm": -8329.394399999997
+      },
+      {
+        "order_date_ist": "2026-10-05",
+        "week_num": 10,
+        "dow_num": 1,
+        "dow_name": "Monday",
+        "night_orders": 536,
+        "night_gmv": 258299.59999999998,
+        "night_cm": -12308.2994
+      },
+      {
+        "order_date_ist": "2026-10-06",
+        "week_num": 10,
+        "dow_num": 2,
+        "dow_name": "Tuesday",
+        "night_orders": 534,
+        "night_gmv": 253839.9000000001,
+        "night_cm": -13817.4646
+      },
+      {
+        "order_date_ist": "2026-10-07",
+        "week_num": 10,
+        "dow_num": 3,
+        "dow_name": "Wednesday",
+        "night_orders": 514,
+        "night_gmv": 248161.86000000002,
+        "night_cm": -13109.572000000002
+      },
+      {
+        "order_date_ist": "2026-10-08",
+        "week_num": 10,
+        "dow_num": 4,
+        "dow_name": "Thursday",
+        "night_orders": 520,
+        "night_gmv": 250227.3299999999,
+        "night_cm": -12941.485599999993
+      },
+      {
+        "order_date_ist": "2026-10-09",
+        "week_num": 10,
+        "dow_num": 5,
+        "dow_name": "Friday",
+        "night_orders": 551,
+        "night_gmv": 267580.11,
+        "night_cm": -10463.469000000003
+      },
+      {
+        "order_date_ist": "2026-10-10",
+        "week_num": 10,
+        "dow_num": 6,
+        "dow_name": "Saturday",
+        "night_orders": 587,
+        "night_gmv": 283827.0700000001,
+        "night_cm": -9229.047999999999
+      },
+      {
+        "order_date_ist": "2026-10-11",
+        "week_num": 10,
+        "dow_num": 0,
+        "dow_name": "Sunday",
+        "night_orders": 524,
+        "night_gmv": 248596.84000000003,
+        "night_cm": -12662.1822
+      },
+      {
+        "order_date_ist": "2026-10-12",
+        "week_num": 11,
+        "dow_num": 1,
+        "dow_name": "Monday",
+        "night_orders": 518,
+        "night_gmv": 242111.89999999997,
+        "night_cm": -13387.101200000003
+      },
+      {
+        "order_date_ist": "2026-10-13",
+        "week_num": 11,
+        "dow_num": 2,
+        "dow_name": "Tuesday",
+        "night_orders": 564,
+        "night_gmv": 271124.91000000003,
+        "night_cm": -10369.595399999998
+      },
+      {
+        "order_date_ist": "2026-10-14",
+        "week_num": 11,
+        "dow_num": 3,
+        "dow_name": "Wednesday",
+        "night_orders": 532,
+        "night_gmv": 250608.71999999997,
+        "night_cm": -12387.947799999998
+      },
+      {
+        "order_date_ist": "2026-10-15",
+        "week_num": 11,
+        "dow_num": 4,
+        "dow_name": "Thursday",
+        "night_orders": 551,
+        "night_gmv": 258257.59000000008,
+        "night_cm": -12412.689199999999
+      },
+      {
+        "order_date_ist": "2026-10-16",
+        "week_num": 11,
+        "dow_num": 5,
+        "dow_name": "Friday",
+        "night_orders": 546,
+        "night_gmv": 260265.07999999996,
+        "night_cm": -11656.863
+      },
+      {
+        "order_date_ist": "2026-10-17",
+        "week_num": 11,
+        "dow_num": 6,
+        "dow_name": "Saturday",
+        "night_orders": 532,
+        "night_gmv": 258982.59999999998,
+        "night_cm": -10958.7676
+      },
+      {
+        "order_date_ist": "2026-10-18",
+        "week_num": 11,
+        "dow_num": 0,
+        "dow_name": "Sunday",
+        "night_orders": 548,
+        "night_gmv": 255055.99,
+        "night_cm": -12430.774000000001
+      },
+      {
+        "order_date_ist": "2026-10-19",
+        "week_num": 12,
+        "dow_num": 1,
+        "dow_name": "Monday",
+        "night_orders": 490,
+        "night_gmv": 243432.01,
+        "night_cm": -12485.997999999996
+      },
+      {
+        "order_date_ist": "2026-10-20",
+        "week_num": 12,
+        "dow_num": 2,
+        "dow_name": "Tuesday",
+        "night_orders": 521,
+        "night_gmv": 245114.73999999993,
+        "night_cm": -14036.275199999998
+      },
+      {
+        "order_date_ist": "2026-10-21",
+        "week_num": 12,
+        "dow_num": 3,
+        "dow_name": "Wednesday",
+        "night_orders": 527,
+        "night_gmv": 244621.57,
+        "night_cm": -14287.029400000003
+      },
+      {
+        "order_date_ist": "2026-10-22",
+        "week_num": 12,
+        "dow_num": 4,
+        "dow_name": "Thursday",
+        "night_orders": 496,
+        "night_gmv": 226283.08000000013,
+        "night_cm": -15770.7824
+      },
+      {
+        "order_date_ist": "2026-10-23",
+        "week_num": 12,
+        "dow_num": 5,
+        "dow_name": "Friday",
+        "night_orders": 521,
+        "night_gmv": 251656.59,
+        "night_cm": -11422.079000000002
+      },
+      {
+        "order_date_ist": "2026-10-24",
+        "week_num": 12,
+        "dow_num": 6,
+        "dow_name": "Saturday",
+        "night_orders": 472,
+        "night_gmv": 217524.33000000002,
+        "night_cm": -16344.22679999999
+      },
+      {
+        "order_date_ist": "2026-10-25",
+        "week_num": 12,
+        "dow_num": 0,
+        "dow_name": "Sunday",
+        "night_orders": 533,
+        "night_gmv": 258053.93999999994,
+        "night_cm": -11141.7074
+      },
+      {
+        "order_date_ist": "2026-10-26",
+        "week_num": 13,
+        "dow_num": 1,
+        "dow_name": "Monday",
+        "night_orders": 480,
+        "night_gmv": 228542.23000000007,
+        "night_cm": -14446.976400000001
+      },
+      {
+        "order_date_ist": "2026-10-27",
+        "week_num": 13,
+        "dow_num": 2,
+        "dow_name": "Tuesday",
+        "night_orders": 522,
+        "night_gmv": 242355.52000000002,
+        "night_cm": -13163.423199999997
+      },
+      {
+        "order_date_ist": "2026-10-28",
+        "week_num": 13,
+        "dow_num": 3,
+        "dow_name": "Wednesday",
+        "night_orders": 543,
+        "night_gmv": 263878.73000000004,
+        "night_cm": -10564.603600000002
+      },
+      {
+        "order_date_ist": "2026-10-29",
+        "week_num": 13,
+        "dow_num": 4,
+        "dow_name": "Thursday",
+        "night_orders": 471,
+        "night_gmv": 229303.34999999992,
+        "night_cm": -14601.606800000005
+      },
+      {
+        "order_date_ist": "2026-10-30",
+        "week_num": 13,
+        "dow_num": 5,
+        "dow_name": "Friday",
+        "night_orders": 521,
+        "night_gmv": 249845.19,
+        "night_cm": -12527.091799999995
+      },
+      {
+        "order_date_ist": "2026-10-31",
+        "week_num": 13,
+        "dow_num": 6,
+        "dow_name": "Saturday",
+        "night_orders": 494,
+        "night_gmv": 223036.24999999994,
+        "night_cm": -16534.595800000003
+      },
+      {
+        "order_date_ist": "2026-11-01",
+        "week_num": 13,
+        "dow_num": 0,
+        "dow_name": "Sunday",
+        "night_orders": 507,
+        "night_gmv": 245876.19000000006,
+        "night_cm": -12525.4342
+      },
+      {
+        "order_date_ist": "2026-11-02",
+        "week_num": 14,
+        "dow_num": 1,
+        "dow_name": "Monday",
+        "night_orders": 521,
+        "night_gmv": 246708.15,
+        "night_cm": -13470.949199999995
+      },
+      {
+        "order_date_ist": "2026-11-03",
+        "week_num": 14,
+        "dow_num": 2,
+        "dow_name": "Tuesday",
+        "night_orders": 525,
+        "night_gmv": 242190.71999999997,
+        "night_cm": -14045.018200000006
+      },
+      {
+        "order_date_ist": "2026-11-04",
+        "week_num": 14,
+        "dow_num": 3,
+        "dow_name": "Wednesday",
+        "night_orders": 502,
+        "night_gmv": 241288.16999999993,
+        "night_cm": -12536.790399999998
+      },
+      {
+        "order_date_ist": "2026-11-05",
+        "week_num": 14,
+        "dow_num": 4,
+        "dow_name": "Thursday",
+        "night_orders": 522,
+        "night_gmv": 253234.13999999998,
+        "night_cm": -11184.9082
+      },
+      {
+        "order_date_ist": "2026-11-06",
+        "week_num": 14,
+        "dow_num": 5,
+        "dow_name": "Friday",
+        "night_orders": 524,
+        "night_gmv": 253977.49,
+        "night_cm": -12166.875000000004
+      },
+      {
+        "order_date_ist": "2026-11-07",
+        "week_num": 14,
+        "dow_num": 6,
+        "dow_name": "Saturday",
+        "night_orders": 529,
+        "night_gmv": 258751.4800000001,
+        "night_cm": -11205.436
+      },
+      {
+        "order_date_ist": "2026-11-08",
+        "week_num": 14,
+        "dow_num": 0,
+        "dow_name": "Sunday",
+        "night_orders": 514,
+        "night_gmv": 241629.39000000007,
+        "night_cm": -13799.193399999998
+      },
+      {
+        "order_date_ist": "2026-11-09",
+        "week_num": 15,
+        "dow_num": 1,
+        "dow_name": "Monday",
+        "night_orders": 509,
+        "night_gmv": 243783.30000000005,
+        "night_cm": -12963.6706
+      },
+      {
+        "order_date_ist": "2026-11-10",
+        "week_num": 15,
+        "dow_num": 2,
+        "dow_name": "Tuesday",
+        "night_orders": 522,
+        "night_gmv": 245779.03000000006,
+        "night_cm": -13244.699999999993
+      },
+      {
+        "order_date_ist": "2026-11-11",
+        "week_num": 15,
+        "dow_num": 3,
+        "dow_name": "Wednesday",
+        "night_orders": 504,
+        "night_gmv": 235466.49000000002,
+        "night_cm": -14272.578599999995
+      },
+      {
+        "order_date_ist": "2026-11-12",
+        "week_num": 15,
+        "dow_num": 4,
+        "dow_name": "Thursday",
+        "night_orders": 510,
+        "night_gmv": 241940.31,
+        "night_cm": -13014.155199999997
+      },
+      {
+        "order_date_ist": "2026-11-13",
+        "week_num": 15,
+        "dow_num": 5,
+        "dow_name": "Friday",
+        "night_orders": 505,
+        "night_gmv": 240970.3899999999,
+        "night_cm": -13030.513599999998
+      },
+      {
+        "order_date_ist": "2026-11-14",
+        "week_num": 15,
+        "dow_num": 6,
+        "dow_name": "Saturday",
+        "night_orders": 524,
+        "night_gmv": 245049.94999999998,
+        "night_cm": -13263.633399999999
+      },
+      {
+        "order_date_ist": "2026-11-15",
+        "week_num": 15,
+        "dow_num": 0,
+        "dow_name": "Sunday",
+        "night_orders": 493,
+        "night_gmv": 233736.23000000004,
+        "night_cm": -14716.055400000008
+      },
+      {
+        "order_date_ist": "2026-11-16",
+        "week_num": 16,
+        "dow_num": 1,
+        "dow_name": "Monday",
+        "night_orders": 499,
+        "night_gmv": 232263.57,
+        "night_cm": -14673.482800000002
+      },
+      {
+        "order_date_ist": "2026-11-17",
+        "week_num": 16,
+        "dow_num": 2,
+        "dow_name": "Tuesday",
+        "night_orders": 516,
+        "night_gmv": 240947.73999999996,
+        "night_cm": -12835.304200000002
+      },
+      {
+        "order_date_ist": "2026-11-18",
+        "week_num": 16,
+        "dow_num": 3,
+        "dow_name": "Wednesday",
+        "night_orders": 551,
+        "night_gmv": 266385.8500000001,
+        "night_cm": -10065.3358
+      },
+      {
+        "order_date_ist": "2026-11-19",
+        "week_num": 16,
+        "dow_num": 4,
+        "dow_name": "Thursday",
+        "night_orders": 447,
+        "night_gmv": 218149.21,
+        "night_cm": -14800.5996
+      },
+      {
+        "order_date_ist": "2026-11-20",
+        "week_num": 16,
+        "dow_num": 5,
+        "dow_name": "Friday",
+        "night_orders": 516,
+        "night_gmv": 250168.69999999998,
+        "night_cm": -11729.334399999998
+      },
+      {
+        "order_date_ist": "2026-11-21",
+        "week_num": 16,
+        "dow_num": 6,
+        "dow_name": "Saturday",
+        "night_orders": 505,
+        "night_gmv": 238916.52999999997,
+        "night_cm": -13360.561199999998
+      },
+      {
+        "order_date_ist": "2026-11-22",
+        "week_num": 16,
+        "dow_num": 0,
+        "dow_name": "Sunday",
+        "night_orders": 504,
+        "night_gmv": 241904.33999999997,
+        "night_cm": -11919.511199999995
+      }
+    ],
+    "history_weekly": [
+      {
+        "week_num": 9,
+        "week_start": "2026-09-28",
+        "week_end": "2026-10-04",
+        "night_orders": 3946.0,
+        "night_gmv": 1850449.86,
+        "night_cm": -84607.35579999999
+      },
+      {
+        "week_num": 10,
+        "week_start": "2026-10-05",
+        "week_end": "2026-10-11",
+        "night_orders": 3766.0,
+        "night_gmv": 1810532.71,
+        "night_cm": -84531.5208
+      },
+      {
+        "week_num": 11,
+        "week_start": "2026-10-12",
+        "week_end": "2026-10-18",
+        "night_orders": 3791.0,
+        "night_gmv": 1796406.7900000003,
+        "night_cm": -83603.7382
+      },
+      {
+        "week_num": 12,
+        "week_start": "2026-10-19",
+        "week_end": "2026-10-25",
+        "night_orders": 3560.0,
+        "night_gmv": 1686686.2600000002,
+        "night_cm": -95488.09819999998
+      },
+      {
+        "week_num": 13,
+        "week_start": "2026-10-26",
+        "week_end": "2026-11-01",
+        "night_orders": 3538.0,
+        "night_gmv": 1682837.46,
+        "night_cm": -94363.7318
+      },
+      {
+        "week_num": 14,
+        "week_start": "2026-11-02",
+        "week_end": "2026-11-08",
+        "night_orders": 3637.0,
+        "night_gmv": 1737779.54,
+        "night_cm": -88409.1704
+      },
+      {
+        "week_num": 15,
+        "week_start": "2026-11-09",
+        "week_end": "2026-11-15",
+        "night_orders": 3567.0,
+        "night_gmv": 1686725.7,
+        "night_cm": -94505.30679999999
+      },
+      {
+        "week_num": 16,
+        "week_start": "2026-11-16",
+        "week_end": "2026-11-22",
+        "night_orders": 3538.0,
+        "night_gmv": 1688735.94,
+        "night_cm": -89384.1292
+      }
+    ],
+    "forecast_daily": [
+      {
+        "date": "2026-11-23",
+        "week_num": 17,
+        "dow_name": "Monday",
+        "pred_night_orders": 484.6,
+        "ci_low_95": 444.8,
+        "ci_high_95": 524.4
+      },
+      {
+        "date": "2026-11-24",
+        "week_num": 17,
+        "dow_name": "Tuesday",
+        "pred_night_orders": 497.3,
+        "ci_low_95": 457.5,
+        "ci_high_95": 537.1
+      },
+      {
+        "date": "2026-11-25",
+        "week_num": 17,
+        "dow_name": "Wednesday",
+        "pred_night_orders": 504.9,
+        "ci_low_95": 465.1,
+        "ci_high_95": 544.7
+      },
+      {
+        "date": "2026-11-26",
+        "week_num": 17,
+        "dow_name": "Thursday",
+        "pred_night_orders": 477.4,
+        "ci_low_95": 437.6,
+        "ci_high_95": 517.2
+      },
+      {
+        "date": "2026-11-27",
+        "week_num": 17,
+        "dow_name": "Friday",
+        "pred_night_orders": 493.5,
+        "ci_low_95": 453.7,
+        "ci_high_95": 533.3
+      },
+      {
+        "date": "2026-11-28",
+        "week_num": 17,
+        "dow_name": "Saturday",
+        "pred_night_orders": 488.3,
+        "ci_low_95": 448.4,
+        "ci_high_95": 528.1
+      },
+      {
+        "date": "2026-11-29",
+        "week_num": 17,
+        "dow_name": "Sunday",
+        "pred_night_orders": 492.9,
+        "ci_low_95": 453.1,
+        "ci_high_95": 532.7
+      },
+      {
+        "date": "2026-11-30",
+        "week_num": 18,
+        "dow_name": "Monday",
+        "pred_night_orders": 477.5,
+        "ci_low_95": 437.7,
+        "ci_high_95": 517.3
+      },
+      {
+        "date": "2026-12-01",
+        "week_num": 18,
+        "dow_name": "Tuesday",
+        "pred_night_orders": 489.9,
+        "ci_low_95": 450.1,
+        "ci_high_95": 529.8
+      },
+      {
+        "date": "2026-12-02",
+        "week_num": 18,
+        "dow_name": "Wednesday",
+        "pred_night_orders": 497.4,
+        "ci_low_95": 457.6,
+        "ci_high_95": 537.2
+      },
+      {
+        "date": "2026-12-03",
+        "week_num": 18,
+        "dow_name": "Thursday",
+        "pred_night_orders": 470.3,
+        "ci_low_95": 430.5,
+        "ci_high_95": 510.1
+      },
+      {
+        "date": "2026-12-04",
+        "week_num": 18,
+        "dow_name": "Friday",
+        "pred_night_orders": 486.2,
+        "ci_low_95": 446.4,
+        "ci_high_95": 526.0
+      },
+      {
+        "date": "2026-12-05",
+        "week_num": 18,
+        "dow_name": "Saturday",
+        "pred_night_orders": 481.0,
+        "ci_low_95": 441.2,
+        "ci_high_95": 520.8
+      },
+      {
+        "date": "2026-12-06",
+        "week_num": 18,
+        "dow_name": "Sunday",
+        "pred_night_orders": 485.5,
+        "ci_low_95": 445.7,
+        "ci_high_95": 525.4
+      },
+      {
+        "date": "2026-12-07",
+        "week_num": 19,
+        "dow_name": "Monday",
+        "pred_night_orders": 470.3,
+        "ci_low_95": 430.5,
+        "ci_high_95": 510.2
+      },
+      {
+        "date": "2026-12-08",
+        "week_num": 19,
+        "dow_name": "Tuesday",
+        "pred_night_orders": 482.6,
+        "ci_low_95": 442.8,
+        "ci_high_95": 522.4
+      },
+      {
+        "date": "2026-12-09",
+        "week_num": 19,
+        "dow_name": "Wednesday",
+        "pred_night_orders": 490.0,
+        "ci_low_95": 450.2,
+        "ci_high_95": 529.8
+      },
+      {
+        "date": "2026-12-10",
+        "week_num": 19,
+        "dow_name": "Thursday",
+        "pred_night_orders": 463.3,
+        "ci_low_95": 423.5,
+        "ci_high_95": 503.1
+      },
+      {
+        "date": "2026-12-11",
+        "week_num": 19,
+        "dow_name": "Friday",
+        "pred_night_orders": 478.9,
+        "ci_low_95": 439.1,
+        "ci_high_95": 518.7
+      },
+      {
+        "date": "2026-12-12",
+        "week_num": 19,
+        "dow_name": "Saturday",
+        "pred_night_orders": 473.7,
+        "ci_low_95": 433.9,
+        "ci_high_95": 513.6
+      },
+      {
+        "date": "2026-12-13",
+        "week_num": 19,
+        "dow_name": "Sunday",
+        "pred_night_orders": 478.2,
+        "ci_low_95": 438.4,
+        "ci_high_95": 518.0
+      },
+      {
+        "date": "2026-12-14",
+        "week_num": 20,
+        "dow_name": "Monday",
+        "pred_night_orders": 463.2,
+        "ci_low_95": 423.4,
+        "ci_high_95": 503.0
+      },
+      {
+        "date": "2026-12-15",
+        "week_num": 20,
+        "dow_name": "Tuesday",
+        "pred_night_orders": 475.3,
+        "ci_low_95": 435.5,
+        "ci_high_95": 515.1
+      },
+      {
+        "date": "2026-12-16",
+        "week_num": 20,
+        "dow_name": "Wednesday",
+        "pred_night_orders": 482.5,
+        "ci_low_95": 442.7,
+        "ci_high_95": 522.3
+      },
+      {
+        "date": "2026-12-17",
+        "week_num": 20,
+        "dow_name": "Thursday",
+        "pred_night_orders": 456.2,
+        "ci_low_95": 416.4,
+        "ci_high_95": 496.0
+      },
+      {
+        "date": "2026-12-18",
+        "week_num": 20,
+        "dow_name": "Friday",
+        "pred_night_orders": 471.6,
+        "ci_low_95": 431.8,
+        "ci_high_95": 511.4
+      },
+      {
+        "date": "2026-12-19",
+        "week_num": 20,
+        "dow_name": "Saturday",
+        "pred_night_orders": 466.5,
+        "ci_low_95": 426.7,
+        "ci_high_95": 506.3
+      },
+      {
+        "date": "2026-12-20",
+        "week_num": 20,
+        "dow_name": "Sunday",
+        "pred_night_orders": 470.9,
+        "ci_low_95": 431.1,
+        "ci_high_95": 510.7
+      }
+    ],
+    "forecast_weekly": [
+      {
+        "week_num": 17,
+        "week_start": "2026-11-23",
+        "week_end": "2026-11-29",
+        "pred_night_orders": 3438.9,
+        "ci_low_95": 3160.2,
+        "ci_high_95": 3717.5
+      },
+      {
+        "week_num": 18,
+        "week_start": "2026-11-30",
+        "week_end": "2026-12-06",
+        "pred_night_orders": 3387.8,
+        "ci_low_95": 3109.2,
+        "ci_high_95": 3666.6
+      },
+      {
+        "week_num": 19,
+        "week_start": "2026-12-07",
+        "week_end": "2026-12-13",
+        "pred_night_orders": 3337.0,
+        "ci_low_95": 3058.4,
+        "ci_high_95": 3615.8
+      },
+      {
+        "week_num": 20,
+        "week_start": "2026-12-14",
+        "week_end": "2026-12-20",
+        "pred_night_orders": 3286.2,
+        "ci_low_95": 3007.6,
+        "ci_high_95": 3564.8
+      }
+    ]
+  }
+}
