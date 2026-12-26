@@ -7,7 +7,7 @@ End-to-end analytics pipeline, unit economics model, free-delivery A/B experimen
 > *(Length: 555 characters)*
 
 ## Live Links
-- **Streamlit Dashboard:** [https://zippto-night-owl-s.streamlit.app/#zippto-night-owl-unit-economics-and-experiment-dashboard]
+- **Streamlit Dashboard:** [https://zippto-night-owl-s.streamlit.app/](https://zippto-night-owl-s.streamlit.app/)
 - **Full PDF Report:** [reports/REPORT.pdf](reports/REPORT.pdf)
 - **1-Page CFO Memo:** [reports/CFO_MEMO.pdf](reports/CFO_MEMO.pdf) | [reports/CFO_MEMO.md](reports/CFO_MEMO.md)
 

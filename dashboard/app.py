@@ -182,7 +182,7 @@ def main() -> None:
 
     c1, c2, c3, c4, c5, c6 = st.columns(6)
     c1.metric("Delivered Orders", f"{k['orders']:,}")
-    c2.metric("Gross GMV", f"₹{k['gmv']/1e6:,.2f}M", help=f"Net GMV: ₹{k['net_gmv']:,.0f}")
+    c2.metric("Gross GMV", f"₹{k['gmv']/1e6:,.1f}M", help=f"Gross GMV: ₹{k['gmv']:,.0f} | Net GMV: ₹{k['net_gmv']:,.0f}")
     c3.metric("AOV (GMV)", f"₹{k['aov']:,.2f}")
     c4.metric("Margin / Order", f"₹{k['cm_per_order']:,.2f}", help=f"Total CM: ₹{k['total_cm']:,.0f} | Store cost in slice: ₹{k['store_cost']:,.0f}")
     c5.metric("Repeat Rate", f"{k['repeat_pct']:.2f}%", help=f"{k['repeat_users']:,} / {k['total_users']:,} users in slice")
